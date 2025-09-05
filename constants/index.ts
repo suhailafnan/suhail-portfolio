@@ -1,17 +1,14 @@
-// import { FaYoutube, FaFacebook } from "react-icons/fa";
-// Add these lines with your other icon imports
-// import { RxGithubLogo, RxLinkedinLogo } from "react-icons/rx"; 
-import { RxGithubLogo, RxLinkedinLogo, RxTwitterLogo } from "react-icons/rx"; 
+import { RxGithubLogo, RxLinkedinLogo, RxTwitterLogo } from "react-icons/rx";
 
-// import {
-//   RxDiscordLogo,
-//   RxGithubLogo,
-//   RxInstagramLogo,
-//   RxTwitterLogo,
-//   RxLinkedinLogo,
-// } from "react-icons";
+// Define a type for a single skill object for type safety
+interface Skill {
+  skill_name: string;
+  image: string;
+  width: number;
+  height: number;
+}
 
-export const SKILL_DATA = [
+export const SKILL_DATA: Skill[] = [
   {
     skill_name: "HTML",
     image: "html.png",
@@ -48,7 +45,6 @@ export const SKILL_DATA = [
     width: 80,
     height: 80,
   },
-
   {
     skill_name: "TypeScript",
     image: "ts.png",
@@ -61,18 +57,6 @@ export const SKILL_DATA = [
     width: 80,
     height: 80,
   },
-  // {
-  //   skill_name: "Framer Motion",
-  //   image: "framer.png",
-  //   width: 80,
-  //   height: 80,
-  // },
-  // {
-  //   skill_name: "Stripe",
-  //   image: "stripe.png",
-  //   width: 80,
-  //   height: 80,
-  // },
   {
     skill_name: "Node.js",
     image: "node.png",
@@ -85,7 +69,7 @@ export const SKILL_DATA = [
     width: 40,
     height: 40,
   },
-] as const;
+];
 
 export const SOCIALS = [
   {
@@ -105,8 +89,7 @@ export const SOCIALS = [
   },
 ] as const;
 
-
-export const FRONTEND_SKILL = [
+export const FRONTEND_SKILL: Skill[] = [
   {
     skill_name: "HTML",
     image: "html.png",
@@ -131,25 +114,22 @@ export const FRONTEND_SKILL = [
     width: 80,
     height: 80,
   },
-
   {
     skill_name: "React",
     image: "react.png",
     width: 80,
     height: 80,
   },
-
-
   {
     skill_name: "Next.js 14",
     image: "next.png",
     width: 80,
     height: 80,
   },
-] as const;
+];
 
-export const BACKEND_SKILL = [
-    {
+export const BACKEND_SKILL: Skill[] = [
+  {
     skill_name: "Solidity",
     image: "Solidity.png",
     width: 80,
@@ -173,55 +153,41 @@ export const BACKEND_SKILL = [
     width: 40,
     height: 40,
   },
+];
 
+// Applying the 'Skill[]' type here fixes the "type 'never'" error
+export const FULLSTACK_SKILL: Skill[] = [];
 
-] as const;
-
-export const FULLSTACK_SKILL = [
-] as const;
-
-export const OTHER_SKILL = [
-
-] as const;
+// Applying the 'Skill[]' type here as well for consistency and future use
+export const OTHER_SKILL: Skill[] = [];
 
 export const PROJECTS = [
   {
     title: "🛒 GigFlow – Decentralized Freelance Marketplace",
-    
     image: "/projects/gigflow.png",
     link: "https://github.com/suhailafnan/gigflow",
   },
   {
-    title: "Decentralized Peer Review \& Research Protocol (BNB Chain)",
-
+    title: "Decentralized Peer Review & Research Protocol (BNB Chain)",
     image: "/projects/opendotsciimage.png",
     link: "https://github.com/suhailafnan/BNBopenDotSci",
   },
-  // {
-  //   title: "Speedline Auto Parts – The Future of Auto Parts",
-   
-  //   image: "/projects/project-3.webp",
-  //   link: "https://speedlineautoparts.netlify.app/",
-  // },
 ] as const;
 
 export const FOOTER_DATA = [
   {
     title: "Community",
     data: [
-
       {
         name: "GitHub",
         icon: RxGithubLogo,
         link: "https://github.com/suhailafnan",
       },
-
     ],
   },
   {
     title: "Social Media",
     data: [
-
       {
         name: "Linkedin",
         icon: RxLinkedinLogo,
@@ -232,7 +198,6 @@ export const FOOTER_DATA = [
   {
     title: "About",
     data: [
-   
       {
         name: "Contact Me",
         icon: null,
@@ -256,5 +221,3 @@ export const NAV_LINKS = [
     link: "#projects",
   },
 ] as const;
-
-
