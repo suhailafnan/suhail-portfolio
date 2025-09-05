@@ -1,6 +1,7 @@
 "use client";
 
-import { SparklesIcon } from "@heroicons/react/24/solid";
+import { SparklesIcon } from "@heroicons/react/solid";
+
 import { motion } from "framer-motion";
 import Image from "next/image";
 import { slideInFromLeft, slideInFromRight, slideInFromTop } from "@/lib/motion";

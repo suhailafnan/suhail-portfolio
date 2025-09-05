@@ -1,14 +1,15 @@
-import { FaYoutube, FaFacebook } from "react-icons/fa";
+// import { FaYoutube, FaFacebook } from "react-icons/fa";
 // Add these lines with your other icon imports
 // import { RxGithubLogo, RxLinkedinLogo } from "react-icons/rx"; 
+import { RxGithubLogo, RxLinkedinLogo, RxTwitterLogo } from "react-icons/rx"; 
 
-import {
-  RxDiscordLogo,
-  RxGithubLogo,
-  RxInstagramLogo,
-  RxTwitterLogo,
-  RxLinkedinLogo,
-} from "react-icons/rx";
+// import {
+//   RxDiscordLogo,
+//   RxGithubLogo,
+//   RxInstagramLogo,
+//   RxTwitterLogo,
+//   RxLinkedinLogo,
+// } from "react-icons";
 
 export const SKILL_DATA = [
   {
@@ -187,13 +188,13 @@ export const PROJECTS = [
   {
     title: "🛒 GigFlow – Decentralized Freelance Marketplace",
     
-    image: "/projects/gigflow image.png",
+    image: "/projects/gigflow.png",
     link: "https://github.com/suhailafnan/gigflow",
   },
   {
     title: "Decentralized Peer Review \& Research Protocol (BNB Chain)",
 
-    image: "/projects/opendotsci image.png",
+    image: "/projects/opendotsciimage.png",
     link: "https://github.com/suhailafnan/BNBopenDotSci",
   },
   // {
