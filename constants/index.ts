@@ -1,4 +1,7 @@
 import { FaYoutube, FaFacebook } from "react-icons/fa";
+// Add these lines with your other icon imports
+// import { RxGithubLogo, RxLinkedinLogo } from "react-icons/rx"; 
+
 import {
   RxDiscordLogo,
   RxGithubLogo,
@@ -85,21 +88,22 @@ export const SKILL_DATA = [
 
 export const SOCIALS = [
   {
-    name: "Instagram",
-    icon: RxInstagramLogo,
-    link: "https://instagram.com",
+    name: "GitHub",
+    icon: RxGithubLogo,
+    link: "https://github.com/suhailafnan",
   },
   {
-    name: "Facebook",
-    icon: FaFacebook,
-    link: "https://facebook.com",
+    name: "LinkedIn",
+    icon: RxLinkedinLogo,
+    link: "https://www.linkedin.com/in/suhail-afnan-0a7467269/",
   },
   {
     name: "Twitter",
     icon: RxTwitterLogo,
-    link: "https://twitter.com",
+    link: "https://x.com/0xsuhaill",
   },
 ] as const;
+
 
 export const FRONTEND_SKILL = [
   {
