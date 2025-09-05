@@ -144,6 +144,12 @@ export const FRONTEND_SKILL = [
 ] as const;
 
 export const BACKEND_SKILL = [
+    {
+    skill_name: "Solidity",
+    image: "Solidity.png",
+    width: 80,
+    height: 80,
+  },
   {
     skill_name: "Node.js",
     image: "node.png",
